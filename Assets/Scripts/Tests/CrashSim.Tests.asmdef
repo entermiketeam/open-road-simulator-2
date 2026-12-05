@@ -1,0 +1,14 @@
+{
+    "name": "CrashSim.Tests",
+    "rootNamespace": "CrashSim.Tests",
+    "references": ["CrashSim.SoftBody"],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": true
+}

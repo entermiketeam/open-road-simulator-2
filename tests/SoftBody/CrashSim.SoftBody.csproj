@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Compiles the exact engine-independent sources Unity uses, outside the editor.
+       netstandard2.1 + C# 9 match Unity's API surface and language level. -->
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <LangVersion>9.0</LangVersion>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <AssemblyName>CrashSim.SoftBody</AssemblyName>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../../Assets/Scripts/SoftBody/**/*.cs" />
+    <Compile Include="../../Assets/Scripts/Tests/**/*.cs" />
+    <Compile Include="../../Assets/Scripts/Vehicles/**/*.cs" />
+    <Compile Include="../../Assets/Scripts/Gameplay/**/*.cs" />
+  </ItemGroup>
+</Project>

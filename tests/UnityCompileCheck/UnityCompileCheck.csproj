@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Compiles the Unity-facing scripts against Unity's public reference assemblies, without the editor.
+       This catches compile errors only: it cannot run a scene. Editor/ scripts are not covered
+       (UnityEditor.dll ships only with the editor). -->
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <LangVersion>9.0</LangVersion>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <DefineConstants>$(DefineConstants);ENABLE_LEGACY_INPUT_MANAGER;UNITY_STANDALONE_OSX</DefineConstants>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <NoWarn>NU1701</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="UnityEngine.Modules" Version="2021.3.33" IncludeAssets="compile" PrivateAssets="all" />
+    <ProjectReference Include="../SoftBody/CrashSim.SoftBody.csproj" />
+    <Compile Include="../../Assets/Scripts/**/*.cs" Exclude="../../Assets/Scripts/SoftBody/**;../../Assets/Scripts/Tests/**;../../Assets/Scripts/Vehicles/**;../../Assets/Scripts/Gameplay/**;../../Assets/Scripts/Editor/**" />
+  </ItemGroup>
+</Project>

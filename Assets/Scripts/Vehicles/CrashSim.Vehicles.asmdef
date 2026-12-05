@@ -1,0 +1,7 @@
+{
+    "name": "CrashSim.Vehicles",
+    "rootNamespace": "CrashSim.Vehicles",
+    "references": ["CrashSim.SoftBody"],
+    "autoReferenced": true,
+    "noEngineReferences": true
+}
